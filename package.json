@@ -6,10 +6,10 @@
 	"scripts": {
 		"index": "bun src/index.ts",
 		"schema1": "bun script/schema1.ts",
-		"format": "oxfmt",
-		"lint": "oxlint",
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
 		"lint-tsc": "tsc --noEmit",
-		"check": "oxfmt && oxlint --fix"
+		"check": "bun fmt && bun check --no-script"
 	},
 	"dependencies": {
 		"zod": "^4.6.7"
